@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Environment variables
+.env
+.env.*
+
+# Database
+db.sqlite3
+
+# Migrations cache
+*.sqlite3
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Static files (if collected)
+staticfiles/
+
+# Media uploads
+media/
+
+# Coverage / testing
+.coverage
+htmlcov/
+
+# pytest cache
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+
+# build
+build/
+dist/
+*.egg-info/
